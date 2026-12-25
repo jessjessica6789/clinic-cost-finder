@@ -23,7 +23,7 @@ jobs:
           python3 - <<'VERIFY'
           from pathlib import Path
           import re
-          tag = '<meta name="google-site-verification" content="vapOlUCjYEmE4uCMUSw-0E497a62HAEgCA4bNFUZtkk" />'
+          tag = '<meta name="google-site-verification" content="E14jq80f34eGTV_2pwe15ZrrjmaYTt4tXaOp_K1s1hU" />'
           for f in Path("dist").rglob("*.html"):
               html = f.read_text(encoding="utf-8")
               if "google-site-verification" not in html:
